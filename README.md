@@ -34,10 +34,17 @@ Project HITMAN is an advanced AI-powered task resolution system designed to effi
 
 Project HITMAN integrates with multiple AI platforms and utilizes Cloudflare Workers for task delegation and distributed processing. The supported AI platforms include:
 
-- Anthropic Claude 3
-- OpenAI ChatGPT 4-Turbo
+- Anthropic Claude laest
+- OpenAI ChatGPT latest
 - OpenAI ChatGPT 3.5
-- Google Vertex AI
+- Google Vertex latest
+- Google Gemini latest
+- Copilot
+- Codex
+- Ollama
+- Grok
+- Cohere
+- DeepSeek
 
 The integration with Cloudflare Workers allows Project HITMAN to distribute tasks to specialized worker bots, enabling efficient and scalable task resolution.
 
@@ -48,6 +55,14 @@ The integration with Cloudflare Workers allows Project HITMAN to distribute task
   - OpenAI ChatGPT 4-Turbo
   - OpenAI ChatGPT 3.5
   - Google Vertex AI
+  - Google Gemini latest
+  - Copilot
+  - Codex
+  - Ollama
+  - Grok
+  - Cohere
+  - DeepSeek
+
 - Dynamic task delegation and processing using Cloudflare Workers
 - Collaborative solution development by AI chatbots
 - Iterative refinement and self-learning capabilities
